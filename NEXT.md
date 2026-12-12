@@ -1,5 +1,12 @@
 # NEXT
 
+## 2026-12-12 (scheduled run): project write-up
+
+- **Built:** `docs/BRIEF.md` ("Housefile in Brief", opens with the At-a-glance block) and `docs/WRITEUP.md` (technical write-up), on branch `docs/writeup-2026-12-11` cut from `main` `55ff0a8`. Docs only; every claim cites a decision, file or PR.
+- **Decided:** D-109 (layout copied from the batch-A write-ups because the countersign/speed-to-lead reference returned 403; week three and accessibility "not verified"; model-fit check not askable unattended).
+- **Left open (Shane):** rename the files if countersign's layout differs; review and merge the draft PR. The "Next session: owner review of PR #5" heading below is stale (PR #5 merged 2026-11-17).
+- **Gate:** no markdown lint script in `package.json` (`lint` is ESLint over code); diff is 4 markdown files. CI result in the PR body.
+
 ## ▶ Next session: owner review of PR #5 (now based on `main`). Do not merge without reading D-104 and D-105.
 
 **2026-11-17 (scheduled run, unattended, branch `phase-2-overnight-2026-10-20`, PR #5 retargeted to `main`, not merged).**
